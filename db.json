@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple iPhone 15 Pro",
+      "price": 999,
+      "category": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24 Ultra",
+      "price": 1199,
+      "category": "Electronics"
+    },
+    {
+      "id": "3",
+      "name": "RedMi S24 Ultra",
+      "price": 1191,
+      "category": "Electronics"
+    },
+    {
+      "name": "Vivo T2 Pro",
+      "category": "Mobile ",
+      "price": "500",
+      "id": "633725"
+    }
+  ]
+}
